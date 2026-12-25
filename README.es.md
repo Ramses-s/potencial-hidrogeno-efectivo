@@ -4,7 +4,7 @@
 
 El potencial efectivo del hidrógeno para ℓ = 1 alcanza su mínimo a dos radios de Bohr del núcleo. ¿Qué tan cerca llega una malla de 400 puntos?
 
-[Ver el cálculo y la gráfica](hydrogen_effective_potential.ipynb)
+[Ver el cálculo y la gráfica](hidrogeno.ipynb)
 
 ## Resultado
 
